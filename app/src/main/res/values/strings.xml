@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">ЭХОСФЕРА</string>
+    <string name="subtitle_orbital_synth">Звуковая гравитация</string>
+
+    <!-- Tools / Modes -->
+    <string name="tool_orb">Импульс</string>
+    <string name="tool_node">Резонатор</string>
+    <string name="tool_string">Струна</string>
+    <string name="tool_well">Маяк</string>
+    <string name="tool_erase">Стереть</string>
+
+    <!-- Gravity modes -->
+    <string name="gravity_orbit">Орбита</string>
+    <string name="gravity_cascade">Дождь</string>
+    <string name="gravity_zero">Дрейф</string>
+    <string name="gravity_tilt">Наклон</string>
+
+    <!-- Scales -->
+    <string name="scale_pentatonic">Пентатоника</string>
+    <string name="scale_lydian">Лидийский</string>
+    <string name="scale_hirajoshi">Хираёси</string>
+    <string name="scale_dorian">Дорийский</string>
+    <string name="scale_ambient">Эмбиент</string>
+
+    <!-- Presets -->
+    <string name="preset_kepler">Часы Кеплера</string>
+    <string name="preset_kepler_desc">Орбитальный полиритм хрусталя</string>
+    <string name="preset_glass_rain">Стеклянный дождь</string>
+    <string name="preset_glass_rain_desc">Каскад капель по медным струнам</string>
+    <string name="preset_billiard">Эфирный бильярд</string>
+    <string name="preset_billiard_desc">Невесомость и призмы эха</string>
+    <string name="preset_pulsar">Двойной пульсар</string>
+    <string name="preset_pulsar_desc">Восьмёрка вокруг двух гравитаций</string>
+
+    <!-- Resonator voices -->
+    <string name="voice_bell">Колокол</string>
+    <string name="voice_crystal">Кристалл</string>
+    <string name="voice_marimba">Маримба</string>
+    <string name="voice_bass">Пульс</string>
+
+    <!-- Controls & Labels -->
+    <string name="action_sound_on">Звук включён</string>
+    <string name="action_sound_off">Без звука</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_play">Запустить</string>
+    <string name="action_clear">Очистить всё</string>
+    <string name="action_clear_orbs">Убрать сферы</string>
+    <string name="action_scenes">Вселенные</string>
+    <string name="action_sound_panel">Синтез</string>
+    <string name="action_save_scene">Сохранить сцену</string>
+    <string name="action_symmetry">Зеркало</string>
+    <string name="action_autopulse">Автоимпульс</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_load">Открыть</string>
+    <string name="action_pulse_burst">Залп сфер</string>
+
+    <!-- Sheet headers & hints -->
+    <string name="sheet_scenes_title">Вселенные и сохранения</string>
+    <string name="sheet_curated_section">Встроенные скульптуры</string>
+    <string name="sheet_saved_section">Мои сцены</string>
+    <string name="sheet_saved_empty">Сохраните свою звуковую вселенную, чтобы вернуться к ней позже</string>
+    <string name="sheet_sound_title">Пульт синтеза</string>
+    <string name="label_scale">Музыкальный лад</string>
+    <string name="label_gravity_mode">Физика поля</string>
+    <string name="label_gravity_strength">Сила поля</string>
+    <string name="label_echo">Эхо и пространство</string>
+    <string name="label_speed">Ход времени</string>
+    <string name="label_symmetry">Симметрия касаний</string>
+    <string name="label_voice">Тембр новых нод</string>
+    <string name="label_master_volume">Громкость</string>
+    <string name="label_haptics">Тактильный отклик</string>
+    <string name="label_autopulse">Дыхание сцены</string>
+    <string name="label_scene_name">Название вселенной</string>
+    <string name="hint_scene_name">Например: Ночной маяк</string>
+    <string name="hint_drag_launch">Потяните, чтобы запустить сферу</string>
+    <string name="hint_draw_string">Проведите линию — появится струна</string>
+    <string name="hint_place_node">Нажмите, чтобы поставить резонатор</string>
+    <string name="hint_place_well">Нажмите — маяк, ещё раз — отталкивание</string>
+    <string name="hint_erase">Нажмите на элемент, чтобы убрать его</string>
+    <string name="badge_orbs_count">Сфер: %1$d</string>
+    <string name="badge_notes_count">Резонанс: %1$d</string>
+    <string name="badge_tilt_unavailable">Датчик наклона недоступен на устройстве</string>
+    <string name="dialog_save_title">Сохранить звуковую сцену</string>
+    <string name="symmetry_off">1×</string>
+    <string name="symmetry_2">2×</string>
+    <string name="symmetry_4">4×</string>
+    <string name="content_desc_backdrop">Космический фон Эхосферы</string>
+    <string name="content_desc_scenes">Открыть библиотеку сцен</string>
+    <string name="content_desc_synth">Открыть пульт синтеза</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ЭХОСФЕРА",
+  "description": "Гравитационный орбитальный синтезатор и живая звуковая скульптура",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
